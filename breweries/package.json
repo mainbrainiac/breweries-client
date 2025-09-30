@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@types/vue-router": "^2.0.0",
-    "axios": "^0.26.1",
+    "axios": "^1.12.2",
     "pinia": "^2.0.13",
     "url": "^0.11.0",
     "vue": "^3.2.25",
@@ -32,7 +32,7 @@
     "jest": "^27.5.1",
     "npm": "^8.11.0",
     "prettier": "^2.6.2",
-    "start-server-and-test": "^1.14.0",
+    "start-server-and-test": "^2.1.2",
     "supertest": "^6.2.2",
     "ts-jest": "^27.1.4",
     "vite": "^2.9.16",
